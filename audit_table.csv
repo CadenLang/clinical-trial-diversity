@@ -1,0 +1,7 @@
+step,rows,note
+1. Load raw per-drug rows (8 annual reports),404,
+2. Parse to numeric,404,'<1'->0.5; NR/NA/-/blank->missing; 20 age values with non-65 cut-off set to missing
+3. Drop exact duplicate rows,403,1 removed
+4. Drop rows with no race/ethnicity/age data,396,7 removed
+5. Map to 6 harmonised therapeutic areas,396,FDA review-division headings (2021-25) mapped; 2018-20 classified from indication
+6. Compute PPR vs Census and flag (<0.75 / 0.75-1.25 / >1.25),396,42 sex-specific programs excluded from the women PPR

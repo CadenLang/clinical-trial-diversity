@@ -1,0 +1,405 @@
+year|area_raw|trade_name|total_N|pct_female|pct_white|pct_black|pct_asian|pct_hispanic|pct_65plus|pct_US
+2018|manual:INF|AEMCOLO||50|83|1|14|3|9|0
+2018|manual:NEU|AIMOVIG||85|15|7|1|7|0|49
+2018|manual:NEU|AJOVY||87|80|9|10|10|2|73
+2018|manual:ONC|AKYNZEO||40|100|<1|<1|NR|32|1
+2018|manual:OTH|ANNOVERA||100|70|14|4|30|0|67
+2018|manual:ONC|ASPARLAS||38|70|5|4|17|0|62
+2018|manual:ONC|BRAFTOVI||41|91|0|3|9|29|9
+2018|manual:INF|BIKTARVY||13|63|29|3|21|2|65
+2018|manual:ONC|COPIKTRA||35|92|3|<1|11|61|30
+2018|manual:CMB|CRYSVITA||60|83|3|11|8|<1|59
+2018|manual:ONC|DAURISMO||28|98|<1|2|NR|98|23
+2018|manual:NEU|DIACOMIT||53|NR|NR|NR|NR|0|0
+2018|manual:CMB|DOPTELET||35|60|3|33|18|25|19
+2018|manual:ONC|ELZONRIS||23|90|4|3|10|56|100
+2018|manual:NEU|EMGALITY||85|77|8|6|21|<1|62
+2018|manual:NEU|EPIDIOLEX||46|86|4|2|2|0|75
+2018|manual:ONC|ERLEADA||0|66|6|12|1|88|28
+2018|manual:NEU|FIRDAPSE||61|89|1|1|13|20|61
+2018|manual:OTH|GALAFOLD||64|97|0|0|6|1|30
+2018|manual:IMM|GAMIFANT||53|65|9|15|NR|0|24
+2018|manual:IMM|ILUMYA||29|80|3|14|9|9|33
+2018|manual:INF|KRINTAFEL||25|2|11|19|70|2|0
+2018|manual:ONC|LIBTAYO||15|96|1|1|3|72|62
+2018|manual:CMB|LOKELMA||41|85|12|2|33|57|90
+2018|manual:ONC|LORBRENA||58|49|1|37|NR|18|34
+2018|manual:NEU|LUCEMYRA||28|67|22|<1|17|<1|100
+2018|manual:ONC|LUMOXITI||21|90|1|1|6|39|44
+2018|manual:ONC|LUTATHERA||49|82|4|<1|3|49|58
+2018|manual:ONC|MEKTOVI||NA|NA|NA|NA|NA|NA|NA
+2018|manual:IMM|MOTEGRITY||76|76|3|19|NR|15|3
+2018|manual:INF|MOXIDECTIN||36|0|100|0|0|9|0
+2018|manual:CMB|MULPLETA||41|50|<1|47|8|37|9
+2018|manual:INF|NUZYRA (ABSSSI)||42|92|4|<1|35|7|83
+2018|manual:INF|NUZYRA (CABP)||45|92|2|5|3|42|<1
+2018|manual:IMM|OLUMIANT||80|67|3|25|25|18|22
+2018|manual:OTH|OMEGAVEN||42|63|12|4|20|0|100
+2018|manual:NEU|ONPATTRO||26|73|2|23|12|42|19
+2018|manual:OTH|ORILISSA||100|88|9|1|15|0|75
+2018|manual:OTH|OXERVATE||62|90|3|NR|10|47|31
+2018|manual:OTH|PALYNZIQ||50|98|1|0|3|0|100
+2018|manual:INF|PIFELTRO||16|61|21|9|28|1|30
+2018|manual:ONC|POTELIGEO||42|70|10|5|4|50|54
+2018|manual:OTH|REVCOVI||40|30|10|40|30|0|60
+2018|manual:IMM|SEYSARA||58|77|16|3|27|0|100
+2018|manual:IMM|SYMDEKO||50|97|1|<1|3|0|0
+2018|manual:IMM|TAKHZYRO||70|90|8|2|4|4|7
+2018|manual:ONC|TALZENNA||98|70|3|11|11|9|36
+2018|manual:CMB|TAVALISSE||61|93|3|3|3|26|13
+2018|manual:NEU|TEGSEDI||31|93|2|2|14|43|48
+2018|manual:ONC|TIBSOVO||50|63|6|3|5|37|83
+2018|manual:INF|TPOXX||59|69|28|1|11|10|100
+2018|manual:INF|TROGARZO||15|55|33|10|25|5|90
+2018|manual:CMB|ULTOMIRIS||47|47|3|39|6|14|4
+2018|manual:ONC|VITRAKVI||48|72|8|3|11|21|88
+2018|manual:ONC|VIZIMPRO||60|23|<1|77|0|40|0
+2018|manual:INF|XERAVA||43|98|<1|<1|2|30|5
+2018|manual:INF|XOFLUZA||50|26|6|67|15|0|34
+2018|manual:ONC|XOSPATA||53|62|5|24|5|41|57
+2018|manual:IMM|YUPELRI||51|90|9|1|4|48|100
+2018|manual:INF|ZEMDRI||53|99|0|0|1|46|1
+2019|manual:CMB|ACCRUFER||68|83|12|2|14|41|57
+2019|manual:CMB|ADAKVEO||55|5|91|NR|24|0|75
+2019|manual:IMM|AKLIEF||55|87|7|3|17|0|45
+2019|manual:ONC|BALVERSA||21|74|2|5|2|61|22
+2019|manual:OTH|BEOVU||56|86|1|11|8|90|33
+2019|manual:ONC|BRUKINSA||25|21|1|76|NR|39|8
+2019|manual:CMB|CABLIVI||67|74|17|2|3|6|22
+2019|manual:NEU|CAPLYTA||24|21|75|1|9|0|100
+2019|manual:NEU|DAYVIGO||76|73|15|11|12|35|54
+2019|manual:INF|EGATEN||58|NR|NR|NR|NR|4|0
+2019|manual:ONC|ENHERTU||100|51|3|42|6|26|35
+2019|manual:CMB|EVENITY||100|62|2|10|37|82|2
+2019|manual:OTH|EXEM FOAM||100|NR|NR|NR|NR|NR|0
+2019|manual:INF|FETROJA||55|96|NR|3|2|53|2
+2019|manual:OTH|FLUORODOPA F 18||32|NR|NR|NR|NR|63|100
+2019|manual:OTH|GIVLAARI||89|78|1|16|9|1|34
+2019|manual:OTH|Ga 68 DOTATOC||57|94|2|1|2|18|100
+2019|manual:IMM|IBSRELA||82|64|31|3|28|8|100
+2019|manual:ONC|INREBIC||43|92|1|7|NR|45|8
+2019|manual:IMM|JEUVEAU||91|84|8|2|0|10|100
+2019|manual:NEU|MAYZENT||60|95|1|3|6|0|9
+2019|manual:NEU|NOURIANZ||49|34|1|64|NR|52|32
+2019|manual:ONC|NUBEQA||0|79|3|13|3|87|9
+2019|manual:CMB|OXBRYTA||59|24|67|1|3|0|36
+2019|manual:ONC|PADCEV||30|85|2|9|4|64|94
+2019|manual:ONC|PIQRAY||100|66|1|22|14|44|9
+2019|manual:ONC|POLIVY||34|71|4|12|3|61|30
+2019|manual:INF|PRETOMANID||48|1|76|NR|NR|0|0
+2019|manual:CMB|REBLOZYL||58|54|1|35|2|0|8
+2019|manual:INF|RECARBRIO||43|92|1|3|6|30|4
+2019|manual:NEU|REYVOW||84|78|18|1|18|4|90
+2019|manual:IMM|RINVOQ||79|85|6|7|27|20|26
+2019|manual:ONC|ROZLYTREK (NSCLC)||55|66|5|23|3|25|51
+2019|manual:ONC|ROZLYTREK** (solid tumors)||||||||
+2019|manual:OTH|SCENESSE||47|98|0|1|NR|4|70
+2019|manual:IMM|SKYRIZI||30|78|3|17|11|11|40
+2019|manual:NEU|SUNOSI||49|77|18|2|8|12|90
+2019|manual:OTH|TISSUEBLUE||NR|NR|NR|NR|NR|NR|NR
+2019|manual:IMM|TRIKAFTA||50|93|1|NR|4|0|60
+2019|manual:ONC|TURALIO||59|88|3|3|14|6|38
+2019|manual:NEU|UBRELVY||89|82|15|1|15|3|100
+2019|manual:OTH|VYLEESI||100|86|12|1|9|0|97
+2019|manual:CMB|VYNDAQEL/VYNDAMAX||10|81|14|NR|3|91|63
+2019|manual:NEU|VYONDYS 53||0|86|2|6|16|0|81
+2019|manual:NEU|WAKIX||50|55|2|NR|NR|6|0
+2019|manual:NEU|XCOPRI||49|74|3|21|7|2|29
+2019|manual:INF|XENLETA||44|79|5|11|8|40|2
+2019|manual:ONC|XPOVIO||47|73|17|1|5|48|81
+2019|manual:NEU|ZULRESSO||100|61|36|1|17|0|100
+2020|manual:INF|ARTESUNATE||26|NR|NR|NR|NR|3|0
+2020|manual:ONC|AYVAKIT||39|72|4|10|3|40|45
+2020|manual:OTH|BARHEMSYS||88|79|9|1|10|14|63
+2020|manual:ONC|BLENREP||47|78|16|2|4|53|61
+2020|manual:OTH|BYFAVO||52|78|17|4|8|31|100
+2020|manual:OTH|CERIANNA||100|15|2|83|0|NR|17
+2020|manual:ONC|DANYELZA||37|69|3|18|6|0|84
+2020|manual:OTH|DETECTNET||48|31|3|1|6|38|36
+2020|manual:OTH|DOJOLVI||48|87|5|4|9|0|91
+2020|manual:INF|EBANGA||54|NR|NR|NR|NR|3|0
+2020|manual:NEU|ENSPRYNG||91|48|12|35|9|NR|29
+2020|manual:NEU|EVRYSDI||53|69|1|19|3|0|3
+2020|manual:OTH|Ga 68 PSMA-11||0|85|2|4|4|72|100
+2020|manual:ONC|GAVRETO||52|50|0|41|4|37|26
+2020|manual:OTH|GEMTESA||85|79|15|5|73|44|90
+2020|manual:CMB|IMCIVREE||52|67|0|4|7|0|4
+2020|manual:INF|INMAZEB||55|NR|NR|NR|NR|NR|0
+2020|manual:ONC|INQOVI||31|92|3|2|5|75|82
+2020|manual:CMB|ISTURISA||77|65|3|29|9|5|18
+2020|manual:IMM|KLISYRI||13|100|0|0|4|73|100
+2020|manual:ONC|KOSELUGO||40|84|8|2|4|0|100
+2020|manual:INF|LAMPIT||54|71|0|0|99|0|0
+2020|manual:ONC|MARGENZA||99|80|5|6|9|21|33
+2020|manual:ONC|MONJUVI||46|89|0|3|NR|69|7
+2020|manual:CMB|NEXLETOL||29|96|3|1|3|58|26
+2020|manual:NEU|NURTEC ODT||85|75|20|2|19|2|100
+2020|manual:OTH|OLINVYK||79|72|23|2|19|18|100
+2020|manual:NEU|ONGENTYS||42|85|0|14|NR|48|0
+2020|manual:ONC|ORGOVYX||0|68|5|21|9|81|24
+2020|manual:IMM|ORLADEYO||66|94|3|1|3|8|63
+2020|manual:OTH|OXLUMO||40|80|0|11|4|0|25
+2020|manual:ONC|PEMAZYRE||57|71|6|15|4|31|61
+2020|manual:INF|PIZENSY||76|60|31|7|38|27|100
+2020|manual:ONC|QINLOCK||43|75|8|7|1|39|47
+2020|manual:ONC|RETEVMO||48|69|3|22|5|34|61
+2020|manual:INF|RUKOBIA||26|68|22|1|29|4|32
+2020|manual:ONC|SARCLISA||48|80|1|12|2|60|2
+2020|manual:CMB|SOGROYA||52|67|2|29|6|14|26
+2020|manual:ONC|TABRECTA||41|74|1|24|7|57|10
+2020|manual:OTH|TAUVID||50|86|5|6|5|80|77
+2020|manual:ONC|TAZVERIK||37|76|7|11|11|3|65
+2020|manual:OTH|TEPEZZA||73|87|8|4|5|15|57
+2020|manual:ONC|TRODELVY||99|76|7|3|7|18|100
+2020|manual:ONC|TUKYSA||99|73|9|4|8|19|54
+2020|manual:NEU|UPLIZNA||94|52|9|21|19|5|18
+2020|manual:INF|VEKLURY||37|57|18|14|21|35|65
+2020|manual:NEU|VILTEPSO||0|44|0|56|6|0|38
+2020|manual:NEU|VYEPTI||87|88|9|1|12|1|68
+2020|manual:IMM|WINLEVI||63|90|6|2|14|0|41
+2020|manual:INF|XEGLYZE||84|97|1|0|66|0|100
+2020|manual:NEU|ZEPOSIA||67|99|1|0|1|0|3
+2020|manual:ONC|ZEPZELCA||40|75|1|1|NR|35|10
+2020|manual:OTH|ZOKINVY||48|NR|NR|NR|NR|0|19
+2021|Heart, Blood, Kidney and Endocrine Diseases|Besremi|NA|39|98|0|0.6|NA|33|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Cosela|NA|33|95|NA|NA|NA|47|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Empaveli|NA|61|61|3|15|NA|21|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Evkeeza|NA|54|74|3|15|3|12|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Kerendia|NA|30|63|5|25|15|58|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Leqvio|NA|32|92|6|1|6|53|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Skytrofa|NA|18|94|2|1|4|0|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Verquvo|NA|24|64|5|22|16|63|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Voxzogo|NA|47|71|4|19|6|0|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Zegalogue (adults)|NA|40|92|2|3|8|4|NA
+2021|Heart, Blood, Kidney and Endocrine Diseases|Zegalogue (pediatrics)|NA|52|94|NA|NA|17|0|NA
+2021|Autoimmune, Inflammatory, and Lung Diseases|Adbry|NA|48|69|7|21|5|5|NA
+2021|Autoimmune, Inflammatory, and Lung Diseases|Bylvay|NA|50|84|3|3|2|0|NA
+2021|Autoimmune, Inflammatory, and Lung Diseases|Korsuva|NA|40|61|29|5|32|33|NA
+2021|Autoimmune, Inflammatory, and Lung Diseases|Livmarli|NA|34|NA|NA|NA|NA|0|NA
+2021|Autoimmune, Inflammatory, and Lung Diseases|Lupkynis|NA|86|38|10|37|26|1|NA
+2021|Autoimmune, Inflammatory, and Lung Diseases|Saphnelo|NA|93|60|13|9|28|3|NA
+2021|Autoimmune, Inflammatory, and Lung Diseases|Tavneos|NA|44|84|2|10|4|49|NA
+2021|Autoimmune, Inflammatory, and Lung Diseases|Tezspire|NA|64|68|5|23|12|16|NA
+2021|Infectious Diseases|Brexafemme|NA|100|67|30|2|18|1|NA
+2021|Infectious Diseases|Cabenuva|NA|28|71|21|5|12|19 (≥50 yrs)|NA
+2021|Infectious Diseases|Fexinidazole|NA|44|NA|NA|NA|NA|31|NA
+2021|Infectious Diseases|Livtencity|NA|39|76|13|5|6|20|NA
+2021|Neurological and Psychiatric Disorders|Aduhelm|NA|52|78|1|9|3|79|NA
+2021|Neurological and Psychiatric Disorders|Amondys 45|NA|0|89|0|6|6|0|NA
+2021|Neurological and Psychiatric Disorders|Azstarys|NA|39|51|37|5|27|0|NA
+2021|Neurological and Psychiatric Disorders|Lybalvi|NA|32|44|52|NA|8|1|NA
+2021|Neurological and Psychiatric Disorders|Ponvory|NA|65|97|0.4|NA|4|35 (≥40 yrs)|NA
+2021|Neurological and Psychiatric Disorders|Qelbree|NA|36|53|42|0.3|NA|0|NA
+2021|Neurological and Psychiatric Disorders|Qulipta|NA|88|80|17|1|13|3|NA
+2021|Neurological and Psychiatric Disorders|Vyvgart|NA|71|84|4|10|5|15|NA
+2021|Cancers|Exkivity|NA|66|37|3|60|1|37|NA
+2021|Cancers|Fotivda|NA|27|95|1|1|6|45|NA
+2021|Cancers|Jemperli|NA|100|82|1|3|NA|49|NA
+2021|Cancers|Lumakras|NA|55|80|3|15|2|56|NA
+2021|Cancers|Pepaxto|NA|43|86|7|NA|3|50|NA
+2021|Cancers|Rezurock|NA|35|83|9|NA|NA|26|NA
+2021|Cancers|Rybrevant|NA|61|35|2|55|3|41|NA
+2021|Cancers|Rylaze|NA|43|72|12|5|34|0|NA
+2021|Cancers|Scemblix|NA|48|75|5|14|10|18|NA
+2021|Cancers|Tepmetko|NA|52|67|1|28|1|79|NA
+2021|Cancers|Tivdak|NA|100|95|1|2|6|13|NA
+2021|Cancers|Truseltiq|NA|38|78|4|10|3|24|NA
+2021|Cancers|Ukoniq|NA|43|89|6|3|5|56|NA
+2021|Cancers|Welireg|NA|48|90|3|2|10|3|NA
+2021|Cancers|Zynlonta|NA|41|90|3|2|9|55|NA
+2021|Other Advances in Drug Therapies|Cytalux|NA|100|85|5|5|12|26 (≥70 yrs)|NA
+2021|Other Advances in Drug Therapies|Nextstellis|NA|100|70|20|5|26|0|NA
+2021|Other Advances in Drug Therapies|Nexviazyme|NA|48|87|4|8|12|12|NA
+2021|Other Advances in Drug Therapies|Nulibry|NA|35|68|NA|22|10|0|NA
+2021|Other Advances in Drug Therapies|Pylarify|NA|0|89|7|2|4|60|NA
+2022|Heart, Blood, Kidney, and Endocrine Diseases|Camzyos|251|40.6|91.2|2.4|2.4|4.8|33.9|NA
+2022|Heart, Blood, Kidney, and Endocrine Diseases|Enjaymo|24|62.5|12.5|0|12.5|0|79.2|NA
+2022|Heart, Blood, Kidney, and Endocrine Diseases|Mounjaro|6263|45|80|4|7|47|33|NA
+2022|Heart, Blood, Kidney, and Endocrine Diseases|Pyrukynd|107|64|75|-|10|3|5|NA
+2022|Heart, Blood, Kidney, and Endocrine Diseases|Rolvedon|643|100|77.1|11.8|8.4|16.6|37.8|NA
+2022|Heart, Blood, Kidney, and Endocrine Diseases|Terlivaz|300|40|90|6|2|15|18|NA
+2022|Heart, Blood, Kidney, and Endocrine Diseases|Tzield|773|36|72|1|26|5|0|NA
+2022|Heart, Blood, Kidney, and Endocrine Diseases|Vonjo|63|44|95|0|0.02|NA|69.8|NA
+2022|Autoimmune, Inflammatory, and Lung Diseases|Cibinqo|1615|47|69|5|12|NA|5|21
+2022|Autoimmune, Inflammatory, and Lung Diseases|Daxxify|609|87|86|5|4|17|30|NA
+2022|Autoimmune, Inflammatory, and Lung Diseases|Nexobrid|331|28|81|10|3|9|5|NA
+2022|Autoimmune, Inflammatory, and Lung Diseases|Sotyktu|1684|33|87|2|10|NA|10|NA
+2022|Autoimmune, Inflammatory, and Lung Diseases|Spevigo|53|68|45|NA|55|0|4|NA
+2022|Autoimmune, Inflammatory, and Lung Diseases|Vtama|1025|42.5|84.9|4.6|6.9|14.9|13.6|NA
+2022|Infectious Diseases|Sunlenca|36|28|44|44|8|28|75|NA
+2022|Infectious Diseases|Vivjoa|871|100|75|17|6|15|<1|NA
+2022|Infectious Diseases|Voquezna Triple Pak and Voquezna Dual Pak|992|63|90|7|NA|26|21|NA
+2022|Neurological and Psychiatric Disorders|Amvuttra|122|35|71|3|17|9.8|38|NA
+2022|Neurological and Psychiatric Disorders|Briumvi|1089|64|98|1.6|0|2|35|8
+2022|Neurological and Psychiatric Disorders|Quviviq|1854|68|89|8|2|10|39|34
+2022|Neurological and Psychiatric Disorders|Relyvrio|137|32|95|2|2|5|23|NA
+2022|Neurological and Psychiatric Disorders|Ztalmy|101|79|92|NA|5|NA|0|NA
+2022|Cancers|Elahere|106|100|96|0|2|2|44|NA
+2022|Cancers|Imjudo|782|15|46|2|49|5|50|NA
+2022|Cancers|Kimmtrak|378|50|87|NA|NA|2|49|NA
+2022|Cancers|Krazati|112|55|83|8|4.5|2.7|51|NA
+2022|Cancers|Lunsumio|90|39|82|4|9|8|33|NA
+2022|Cancers|Lytgobi|103|56|50|8|29|2|22|NA
+2022|Cancers|Opdualag|714|42|97|<1|NA|6|46|NA
+2022|Cancers|Pluvicto|831|0|87|7|2|1.7|75|NA
+2022|Cancers|Rezlidhia|153|48|46|3|3|NA|65|NA
+2022|Cancers|Tecvayli|110|44|91|5|3|12|53|NA
+2022|Cancers|Relyvrio|137|32|95|2|2|5|23|NA
+2022|Other Advances in Drug Therapies|Elucirem|551|57|78|2|12|13|34|NA
+2022|Other Advances in Drug Therapies|Omlonti|1203|55|48|19|32|10|47|69
+2022|Other Advances in Drug Therapies|Vabysmo (nAMD)|1329|59|87|1|9|NA|59|NA
+2022|Other Advances in Drug Therapies|Vabysmo (DME)|1891|40|79|7|19|NA|43|NA
+2022|Other Advances in Drug Therapies|Xenoview|83|31|88|11|1|1|43|NA
+2022|Other Advances in Drug Therapies|Xenpozyme|38|58|90|N/A|5|26|3|NA
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Aphexda|122|35.2|86.1|8.2|1.6|9.8|44.3|63.9
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Brenzavvy|3346|35.3|73.2|5.8|16.0|16.7|43.6|36.1
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Fabhalta|137|61.3|62.8|3.6|33.6|8.8|21.2|5.8
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Filspari|281|31.0|61.6|1.4|34.5|6.8|55.2 (≥ 45 years)|16.4
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Inpefa|11806|43.8|83.4|3.5|5.9|31.1|69.6|10.5
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Jesduvroq|2964|42.7|66.7|15.6|12.0|24.9|33.0|28.5
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Ngenla|224|28.1|74.6|0.9|20.1|10.7|59.8 (≥ 7 to < 12 years)|18.8
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Rivfloza|29|55.2|69.0|0|17.2|6.9|62.1 (≥ 18 years)|10.3
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Ryzneuta|515|100|99.8|0.2|0|0.6|13.8|0.4
+2023|Heart, Blood, Kidney, and Endocrine Diseases|Sohonos|139|49.6|76.3|1.4|5|15.8|44.6 (≥ 18 years)|51.1
+2023|Autoimmune, Inflammatory, and Lung Diseases|Bimzelx|839|28.2|83.8|1.8|13.0|4.8|8.2|19.9
+2023|Autoimmune, Inflammatory, and Lung Diseases|Filsuvez|223|39.9|83.4|1.3|4.9|34.5|31.4 (≥18 years)|6.3
+2023|Autoimmune, Inflammatory, and Lung Diseases|Joenja|31|51.6|80.6|6.5|6.5|3.2|61.3 (≥18 years)|51.6
+2023|Autoimmune, Inflammatory, and Lung Diseases|Litfulo|718|62.1|68.0|3.8|25.9|12.1|86.4 (≥18 years)|27.2
+2023|Autoimmune, Inflammatory, and Lung Diseases|Omvoh|1062|40.2|71.3|1.0|25.3|3.3|7.6|12.8
+2023|Autoimmune, Inflammatory, and Lung Diseases|Velsipity|741|43.6|83.1|1.8|12.3|5.0|5.9|14.0
+2023|Autoimmune, Inflammatory, and Lung Diseases|Veopoz|10|60.0|70.0|0|20.0|10.0|20.0 (≥12 years)|10.0
+2023|Infectious Diseases|Beyfortus|2943|48.0|62.7|23.0|2.3|15.9|12.1 (> 6 months)|24.5
+2023|Infectious Diseases|Defencath|806|41.9|63.3|29.5|4.1|45.4|41.1|100
+2023|Infectious Diseases|Paxlovid|3188|50.4|73.4|4.0|14.2|41.8|10.2|37.9
+2023|Infectious Diseases|Rezzayo|199|38.2|60.8|4.5|29.1|5.5|40.7|25.6
+2023|Infectious Diseases|Xacduro|177|26.0|49.2|0.6|43.5|13.6|55.4|0.6
+2023|Neurological and Psychiatric Disorders|Agamree|118|0|83.1|1.7|10.2|4.2|29.7 (= 6 years)|24.5
+2023|Neurological and Psychiatric Disorders|Daybue|187|100|92.0|1.1|3.2|9.1|11.8 (≥ 18 years)|100
+2023|Neurological and Psychiatric Disorders|Exxua|456|64.7|68.6|16.9|1.3|13.5|0.9|NA
+2023|Neurological and Psychiatric Disorders|Leqembi|856|49.5|90.5|2.5|6.2|0.0|80.0|80.1
+2023|Neurological and Psychiatric Disorders|Pombiliti|123|54.5|84.6|0.8|3.3|NA|11.4|30.1
+2023|Neurological and Psychiatric Disorders|Qalsody|108|42.6|63.9|0.9|8.3|4.6|13.0|50.9
+2023|Neurological and Psychiatric Disorders|Rystiggo|200|60.5|68.0|2.5|10.5|6.5|24.5|20.5
+2023|Neurological and Psychiatric Disorders|Skyclarys|103|46.6|97.1|NA|NA|4.9|76.7 (≥ 18 years)|68.9
+2023|Neurological and Psychiatric Disorders|Wainua|144|30.6|77.8|3.5|15.3|15.3|30.6|13.2
+2023|Neurological and Psychiatric Disorders|Zavzpret|1581|85.5|78.3|16.3|3.7|18.1|3.9|100
+2023|Neurological and Psychiatric Disorders|Zilbrysq|174|56.9|73.6|7.5|12.1|6.9|27.6|50.6
+2023|Neurological and Psychiatric Disorders|Zurzuvae|345|100|64.1|30.1|1.2|31.6|78.8 (≥ 25 years)|55.1
+2023|Cancers|Augtyro|127|63.8|33.9|1.6|59.1|3.1|26.8|22.0
+2023|Cancers|Columvi|132|35.6|77.3|0.8|4.5|5.5|56.1|12.1
+2023|Cancers|Elrexfio|97|40.2|59.8|5.2|13.4|7.2|67.0|38.1
+2023|Cancers|Epkinly|148|38.5|60.8|0.7|19.6|0.7|50|16.2
+2023|Cancers|Fruzaqla|1107|42.2|50.5|1.8|43.1|3.1|37.3|11.2
+2023|Cancers|Jaypirca|120|20.8|77.5|1.7|14.2|2.5|77.5|60.8
+2023|Cancers|Loqtorzi|289|17.0|0|0|100|0|4.8|0
+2023|Cancers|Ogsiveo|142|64.8|83.1|6.3|2.8|7.0|26.1 (≥ 46 years)|63.4
+2023|Cancers|Ojjaara|376|38.8|80.6|1.6|8.8|3.7|73.4|13.3
+2023|Cancers|Orserdu|467|98.5|70.4|2.8|6.6|7.7|45.6|28.3
+2023|Cancers|Talvey|187|43.3|90.4|5.3|2.7|8.0|59.9|22.5
+2023|Cancers|Truqap|708|99.0|57.5|1.1|26.7|8.8|30.6|6.2
+2023|Cancers|Vanflyta|539|54.5|59.7|1.3|29.3|4.1|25.0|3.9
+2023|Cancers|Zynyz|65|35.4|78.5|NA|1.5|NA|78.5|16.9
+2023|Reproductive, Urologic, and Rare Metabolic Diseases|Elfabrio|93|39.8|90.3|6.5|2.2|5.4|48.4 (≥ 45 years)|67.7
+2023|Reproductive, Urologic, and Rare Metabolic Diseases|Lamzede|30|43.3|96.7|0|0|NA|36.7 (≥ 18 and < 35 years)|0
+2023|Reproductive, Urologic, and Rare Metabolic Diseases|Veozah|1022|100|81.4|17.0|1.0|23.8|46.7% (≥ 55 years)|62.8
+2023|Ophthalmologic and Imaging Therapies|Izervay|624|69.6|86.9|0.3|0.3|8.5|91.2|50.6
+2023|Ophthalmologic and Imaging Therapies|Miebo|1217|75.7|75.2|12.4|10.3|18.2|39.2|100
+2023|Ophthalmologic and Imaging Therapies|Posluma|747|0|78.2|12.2|1.6|4.7|62.0|82.1
+2023|Ophthalmologic and Imaging Therapies|Xdemvy|833|52.8|89.4|7.4|1.3|7.1|62.2|100
+2024|Heart, Blood, Kidney, and Endocrine Diseases|WINREVAIR|323|79|89|2|2|18|17|27
+2024|Heart, Blood, Kidney, and Endocrine Diseases|VOYDEYA|63|59|44|2|40|6|25|14
+2024|Heart, Blood, Kidney, and Endocrine Diseases|PIASKY|204|45|30|2|67|12|11|0
+2024|Heart, Blood, Kidney, and Endocrine Diseases|TRYVIO|487|41|83|11|5|10|44|28
+2024|Heart, Blood, Kidney, and Endocrine Diseases|VAFSEO|3923|46|64|24|5|38|34|61
+2024|Heart, Blood, Kidney, and Endocrine Diseases|HYMPAVZI|116|0|48|1|50|10|1|1
+2024|Heart, Blood, Kidney, and Endocrine Diseases|ATTRUBY|611|9|88|5|2|2|97|19
+2024|Heart, Blood, Kidney, and Endocrine Diseases|RAPIBLYK|1102|48|NA|NA|NA|NA|NA|NA
+2024|Heart, Blood, Kidney, and Endocrine Diseases|CRENESSITY|285|49|80|2|5|9|0|45
+2024|Heart, Blood, Kidney, and Endocrine Diseases|ALHEMO|52|0|40|10|38|8|2|8
+2024|Heart, Blood, Kidney, and Endocrine Diseases|XOLREMDI|31|58|94|0|3|3|6|19
+2024|Heart, Blood, Kidney, and Endocrine Diseases|YORVIPATH|82|78|93|0|6|9|2|37
+2024|Heart, Blood, Kidney, and Endocrine Diseases|TRYNGOLZA|66|58|85|0|9|11|9|29
+2024|Autoimmune, Inflammatory, and Lung Diseases|ZELSUVMI|1598|49|88|6|1|21|0|100
+2024|Autoimmune, Inflammatory, and Lung Diseases|LETYBO|1271|91|91|7|1|13|12|69
+2024|Autoimmune, Inflammatory, and Lung Diseases|IQIRVO|161|96|91|1|2|0|22|39
+2024|Autoimmune, Inflammatory, and Lung Diseases|SOFDRA|701|56|78|20|1|31|1|100
+2024|Autoimmune, Inflammatory, and Lung Diseases|OHTUVAYRE|1553|47|92|4|2|4|55|39
+2024|Autoimmune, Inflammatory, and Lung Diseases|LEQSELVI|1209|64|74|9|6|8|0|43
+2024|Autoimmune, Inflammatory, and Lung Diseases|NEMLUVIO|560|60|81|7|9|4|25|18
+2024|Autoimmune, Inflammatory, and Lung Diseases|LIVDELZI|193|95|88|2|6|29|21|32
+2024|Autoimmune, Inflammatory, and Lung Diseases|EBGLYSS|1062|50|63|11|21|13|8|48
+2024|Autoimmune, Inflammatory, and Lung Diseases|ALYFTREK|971|46|95|1|0|3|0|38
+2024|Autoimmune, Inflammatory, and Lung Diseases|REZDIFFRA|888|56|89|2|3|21|26|66
+2024|Infectious Diseases|ZEVTERA|1842|40|84|3|8|22|24|28
+2024|Infectious Diseases|ORLYNVAH|2095|100|85|13|1|46|25|76
+2024|Infectious Diseases|EXBLIFEP|678|60|95|0|1|8|37|0
+2024|Neurological and Psychiatric Disorders|DUVYZAT|120|0|92|0|3|8|0|23
+2024|Neurological and Psychiatric Disorders|KISUNLA|1736|57|91|2|6|4|90|72
+2024|Neurological and Psychiatric Disorders|COBENFY|470|25|31|68|1|11|52|90
+2024|Cancers|TEVIMBRA|513|16|19|0|80|1|38|0.3
+2024|Cancers|ANKTIVA|77|26|88|3|3|8|74|100
+2024|Cancers|OJEMDA|76|47|53|3|7|4|0|33
+2024|Cancers|IMDELLTRA|99|28|58|0|41|1|59|3
+2024|Cancers|VORANIGO|331|44|78|1|4|5|1|53
+2024|Cancers|LAZCLUZE|858|61|38|1|58|12|45|1
+2024|Cancers|VYLOY|1072|38|43|1|47|8|36|7
+2024|Cancers|REVUFORJ|104|64|72|8|10|22|13|94
+2024|Cancers|ZIIHERA|62|55|31|0|61|8|47|24
+2024|Cancers|BIZENGRI|64|64|33|0|56|0|47|42
+2024|Cancers|BIZENGRI|30|43|87|3.3|6.7|10|10|60
+2024|Cancers|UNLOXCYT|109|28|85|1|6|7|78|0
+2024|Cancers|RYTELO|178|38|80|2|6|6|80|7
+2024|Cancers|ENSACOVE|290|49|41|1|56|8|18|4
+2024|Cancers|NIKTIMVO|79|42|85|3|5|6|27|47
+2024|Cancers|ITOVEBI|325|98|59|1|38|6|16|5
+2024|Reproductive, Urologic, and Rare Metabolic Diseases|MIPLYFFA|39|56|87|0|5|5|0|8
+2024|Reproductive, Urologic, and Rare Metabolic Diseases|AQNEURSA|60|45|90|NA|3|NA|3|0
+2024|Ophthalmologic and Imaging Therapies|LUMISIGHT|357|100|83|6|6|3|48|100
+2024|Ophthalmologic and Imaging Therapies|IOMERVU|1105|NA|NA|NA|NA|NA|NA|NA
+2024|Ophthalmologic and Imaging Therapies|FLYRCADO|1333|32|82|10|1|9|46|76
+2025|Heart, Blood, Kidney, and Endocrine Diseases|QFITLIA|177|0|34|1|62|6|1|7
+2025|Heart, Blood, Kidney, and Endocrine Diseases|VANRAFIA|270|59|36|2|57|21|6|13
+2025|Heart, Blood, Kidney, and Endocrine Diseases|WAYRILZ|202|63|62|0|32|20|18|7
+2025|Heart, Blood, Kidney, and Endocrine Diseases|FORZINITY|12|0|92|0|0|0|0|100
+2025|Heart, Blood, Kidney, and Endocrine Diseases|PALSONIFY|169|54|59|4|21|33|15|12
+2025|Heart, Blood, Kidney, and Endocrine Diseases|REDEMPLO|75|51|73|0|21|3|12|12
+2025|Heart, Blood, Kidney, and Endocrine Diseases|VOYXACT|320|38|38|0|59|12|3|10
+2025|Heart, Blood, Kidney, and Endocrine Diseases|LEROCHOL|2322|40|80|16|4|6|45|22
+2025|Heart, Blood, Kidney, and Endocrine Diseases|CARDAMYST|255|71|93|3|2|6|13|29
+2025|Heart, Blood, Kidney, and Endocrine Diseases|YARTEMLA|47|43|36|4|15|4|11|19
+2025|Heart, Blood, Kidney, and Endocrine Diseases|MYQORZO|282|41|79|1|19|3|40|33
+2025|Autoimmune, Inflammatory, and Lung Diseases|EKTERLY|110|60|84|1|9|6|4|31
+2025|Autoimmune, Inflammatory, and Lung Diseases|BRINSUPRI|1977|65|75|1|11|26|50|16
+2025|Autoimmune, Inflammatory, and Lung Diseases|ANDEMBRY|64|59|86|2|9|5|6|33
+2025|Autoimmune, Inflammatory, and Lung Diseases|ANZUPGO|959|64|90|1|4|3|8|0
+2025|Autoimmune, Inflammatory, and Lung Diseases|DAWNZERA|90|53|91|2|1|7|2|20
+2025|Autoimmune, Inflammatory, and Lung Diseases|RHAPSIDO|912|67|55|3|37|15|8|22
+2025|Autoimmune, Inflammatory, and Lung Diseases|JASCAYD|1322|18|69|0|30|8|79|16
+2025|Autoimmune, Inflammatory, and Lung Diseases|EXDENSUR|762|61|77|5|17|12|25|25
+2025|Autoimmune, Inflammatory, and Lung Diseases|NEREUS|681|62|81|5|9|12|13|100
+2025|Infectious Diseases|BLUJEPA|1201|100|84|6|4|29|28|52
+2025|Infectious Diseases|ENFLONSIA|4510|49|47|14|25|29|0|11
+2025|Infectious Diseases|NUZOLVENCE|744|9|13|55|31|4|1|19
+2025|Neurological and Psychiatric Disorders|JOURNAVX|2447|89|72|24|2|35|5|100
+2025|Neurological and Psychiatric Disorders|IMAAVY|153|60|63|1|32|8|24|12
+2025|Cancers|DATROWAY|732|99|48|2|41|11|22|8
+2025|Cancers|GOMEKLI|114|59|75|14|4|8|2|100
+2025|Cancers|ROMVIMZA|123|59|65|3|4|3|7|11
+2025|Cancers|PENPULIMAB-KCQX|421|20|1|0|98|1|5|1
+2025|Cancers|EMRELIS|84|75|61|1|38|0|45|7
+2025|Cancers|IBTROZI|270|57|10|1|84|1|23|2
+2025|Cancers|AVMAPKI FAKZYNJA CO-PACK|57|100|75|4|4|4|40|49
+2025|Cancers|ZEGFROVY|85|67|33|0|65|2|46|6
+2025|Cancers|MODEYSO|376|52|74|9|4|13|4|100
+2025|Cancers|HERNEXEOS|105|69|40|0|49|2|40|9
+2025|Cancers|KEYTRUDA QLEX|377|29|63|3|29|31|53|1
+2025|Cancers|INLURIYO|256|100|61|4|26|19|34|13
+2025|Cancers|HYRNUO|122|67|25|3|66|2|39|9
+2025|Cancers|GRAFAPEX|570|39|NA|NA|NA|NA|26|0
+2025|Cancers|LYNOZYFIC|80|36|69|14|12|3|66|78
+2025|Cancers|KOMZIFTI|112|56|78|2|4|3|63|46
+2025|Reproductive, Urologic, and Rare Generic Metabolic Diseases|SEPHIENCE|98|51|92|0|0|19|0|46
+2025|Reproductive, Urologic, and Rare Generic Metabolic Diseases|LYNKUET|796|100|80|17|1|9|0|51
+2025|Reproductive, Urologic, and Rare Generic Metabolic Diseases|KYGEVVI|78|46|82|4|5|36|0|22
+2025|Ophthalmologic and Imaging Therapies|TRYPTYR|931|75|76|14|8|12|45|100
+2025|Ophthalmologic and Imaging Therapies|VIZZ|698|65|88|5|5|25|7|100
