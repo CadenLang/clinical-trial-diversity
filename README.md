@@ -4,7 +4,7 @@ Data and code for the Section 3.2 analysis in our data wrangling report.
 
 ## Data
 
-`data/raw_dts_2018_2025.psv` contains the per-drug demographic tables, which we transcribed by hand from the FDA Drug Trials Snapshots (DTS) annual summary reports for 2018–2025. Each row is one approval program. The values are kept exactly as FDA printed them, including "NR", "<1" and non-standard age cut-offs, so that the cleaning step can be reproduced.
+`raw_dts_2018_2025.psv` contains the per-drug demographic tables, which we transcribed by hand from the FDA Drug Trials Snapshots (DTS) annual summary reports for 2018–2025. Each row is one approval program. The values are kept exactly as FDA printed them, including "NR", "<1" and non-standard age cut-offs, so that the cleaning step can be reproduced.
 
 The Census benchmark is US Census Bureau QuickFacts, Vintage 2025: women 50.9%, White 72.3%, Black 13.5%, Asian 6.9%, Hispanic 20.5%, age 65+ 18.9%.
 
@@ -23,10 +23,8 @@ Source reports:
 
 ## How to run
 
-```
-pip install pandas numpy scipy matplotlib
-python dts_pipeline.py data/raw_dts_2018_2025.psv out
-```
+    pip install pandas numpy scipy matplotlib
+    python dts_pipeline.py raw_dts_2018_2025.psv out
 
 ## Pipeline steps
 
@@ -38,7 +36,7 @@ python dts_pipeline.py data/raw_dts_2018_2025.psv out
 6. Compute the participation-to-prevalence ratio (PPR) against the Census benchmark and flag each program as under (<0.75), adequate (0.75–1.25) or over (>1.25). Sex-specific drugs are excluded from the PPR for women.
 7. Aggregate by group, approval year, therapeutic area and US-enrollment share, and draw the figures.
 
-## Outputs (`out/`)
+## Outputs
 
 | File | Contents |
 |---|---|
